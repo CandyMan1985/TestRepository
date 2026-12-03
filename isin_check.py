@@ -14,5 +14,5 @@ def isin_is_valid(isin: str) -> bool:
     return total % 10 == 0
 
 if __name__ == "__main__":
-    for s in ["US0378331005", "LU2128008567", "US0378331004"]:
+    for s in ["de0005810055", "LU2128008567", "US0378331004"]:
         print(s, isin_is_valid(s))
